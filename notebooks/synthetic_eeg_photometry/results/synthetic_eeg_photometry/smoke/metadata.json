@@ -1,0 +1,47 @@
+{
+  "config": {
+    "duration_seconds": 90,
+    "raw_fs": 200,
+    "fs": 100,
+    "seed": 42,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "smoothness_weight": 0.05,
+    "sequence_samples": 200,
+    "sequence_step": 100,
+    "hidden_size": 32,
+    "batch_size": 32,
+    "geometry_max_points": 120,
+    "analysis_seconds": 10,
+    "analysis_step_seconds": 5,
+    "max_order": 16
+  },
+  "parameters": {
+    "eeg": {
+      "order": 16,
+      "tau": 3,
+      "tau_method": "first AMI minimum",
+      "geometry_window_seconds": 2,
+      "order_boundary": true
+    },
+    "photometry": {
+      "order": 16,
+      "tau": 109,
+      "tau_method": "first AMI minimum",
+      "geometry_window_seconds": 5,
+      "order_boundary": true
+    }
+  },
+  "train_scales": {
+    "eeg": {
+      "mean": -0.0006276843487285078,
+      "std": 0.9459846615791321
+    },
+    "photometry": {
+      "mean": 0.20270124077796936,
+      "std": 0.23115193843841553
+    }
+  },
+  "package_version": "1.0.0",
+  "reconstruction": "observed-history conditional, not autonomous forecast"
+}
